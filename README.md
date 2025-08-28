@@ -88,6 +88,8 @@ Rename the remote image url's with local images (if available), this method is i
 - https://4geeks.com/how-to/javascript-array-intersection
 - https://4geeks.com/how-to/what-does-double-slash-mean-in-python-floor
 - https://4geeks.com/how-to/how-to-call-a-function-in-javascript
+
+  ...(Change)
 - https://4geeks.com/es/how-to/como-clonar-un-repositorio-de-github
 - https://4geeks.com/how-to/regex-for-whitespace
 - https://4geeks.com/es/how-to/regex-para-no-match
